@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Calculadora básica</title>
+         <link rel="stylesheet" href="style.css">
+         <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <main id="contenedor-calculadora">
+            <h1 id="titulo">Calculadora</h1>
+            <div class="calculadora">
+                <input type="text" id="pantalla" readonly placeholder="0">
+                <div class="botones-grid">
+                <button onclick="limpiar()" class="btn-especial" id="btn-clear">C</button>
+                <button onclick="agregar('/')" class="btn-operacion">/</button>
+                <button onclick="agregar('*')" class="btn-operacion">*</button>
+                <button onclick="agregar('-')" class="btn-operacion">-</button>   
+                <button onclick="agregar('7')">7</button>
+                <button onclick="agregar('8')">8</button>
+                <button onclick="agregar('9')">9</button>
+                <button onclick="agregar('+')" class="btn-operacion">+</button>
+                <button onclick="agregar('4')">4</button>
+                <button onclick="agregar('5')">5</button>
+                <button onclick="agregar('6')">6</button>
+                <button onclick="calcular()" id="btn-igual">=</button>
+                <button onclick="agregar('1')">1</button>
+                <button onclick="agregar('2')">2</button>
+                <button onclick="agregar('3')">3</button>
+                <button onclick="agregar('0')">0</button>
+                </div>
+            </div>
+
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
